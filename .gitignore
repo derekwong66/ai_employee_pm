@@ -1,11 +1,57 @@
-node_modules/
+# ============================================================
+# 小P .gitignore — 隐私数据不上传
+# ============================================================
+
+# ─── 日记/记忆（含隐私信息）───
+memory/
+
+# ─── OpenClaw 内部状态 ───
 .openclaw/
+
+# ─── 二进制/文档文件 ───
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.xls
+*.xlsx
+*.doc
+*.docx
+*.pptx
+*.csv
+*.zip
+*.tar
+*.gz
+
+# ─── 依赖 ───
+node_modules/
+
+# ─── 环境/密钥 ───
+.env
+.env.*
+*.key
+*.pem
+*.cert
+
+# ─── 系统文件 ───
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ─── 技能/Agent 缓存 ───
+.agents/
 .claude/
 .clawhub/
-.agents/
 skills/
 skills-lock.json
 package-lock.json
 package.json
 TaskProgress.md
-memory/
+
+# ─── 项目数据 ───
+data/
+output/
