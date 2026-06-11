@@ -42,14 +42,12 @@ Thumbs.db
 *.swo
 *~
 
-# ─── 技能/Agent 缓存 ───
-.agents/
+# ─── Agent 缓存/锁文件 ───
 .claude/
 .clawhub/
-skills/
-skills-lock.json
 package-lock.json
 package.json
+skills-lock.json
 TaskProgress.md
 
 # ─── 项目数据 ───
