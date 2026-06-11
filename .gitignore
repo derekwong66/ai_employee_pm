@@ -1,0 +1,11 @@
+node_modules/
+.openclaw/
+.claude/
+.clawhub/
+.agents/
+skills/
+skills-lock.json
+package-lock.json
+package.json
+TaskProgress.md
+memory/
